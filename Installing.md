@@ -13,6 +13,7 @@ Create a database in CouchDB. This can be done using [Futon](http://docs.couchdb
 Once the database is created, use Kanso to push the design document into the database
 
 	cd {repository_path}/couchdb/lms
+	kanso install
 	kanso push http://127.0.0.1:5984/lms-data
 
 ## Step 3. Install the pslms Python module
