@@ -1,9 +1,9 @@
 The `ps2couch` python script reads IMS Enterprise data (including D2L XML4 data) and writes them to a CouchDB database. The script requires four arguments.
 
-	file    path to file with data to import
-	element name of the elements that will become documents in the database
-	type    name for the type of data that each element represents
-	db      name of the environment variable containing the database URL
+	**file**     path to file with data to import
+	**element**  name of the elements that will become documents in the database
+	**type**     name for the type of data that each element represents
+	**db**       name of the environment variable containing the database URL
 
 ## Example invocations
 
