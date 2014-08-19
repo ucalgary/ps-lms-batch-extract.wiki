@@ -4,7 +4,7 @@ Visit [Apache CouchDB](http://couchdb.apache.org/#download) and [Kanso](http://k
 
 CouchDB is used to hold data from PeopleSoft and Destiny One, and transforms the data for use by Desire2Learn and Ares. The transforms are written as CouchDB views and lists. They are loaded from the repository into CouchDB design documents using Kanso.
 
-## Step 2. Create a database and load the design documents
+## Step 2. Create a database and load the design document
 
 Create a database in CouchDB. This can be done using [Futon](http://docs.couchdb.org/en/latest/intro/futon.html), or by sending a HTTP request like the following.
 
