@@ -2,7 +2,7 @@ Generating data exports for use by the Desire2Learn Holding Tank or Ares is acco
 
 ## Desire2Learn XML4 Data
 
-The Desire2Learn Holding Tank expects five files covering templates, offerings, sections, users and enrollments. The following are example requests to CouchDB to generate these five files.
+The Desire2Learn Holding Tank expects five files covering templates, offerings, sections, users and enrollments. The following are example requests using cURL to CouchDB that will generate these five files.
 
 	export DB_LIST="http://127.0.0.1:5984/lms-data/_design/lms/_list"
 	curl -o 1-tempates.xml "$DB_LIST"/xml4_template/processed_courses?include_docs=True
