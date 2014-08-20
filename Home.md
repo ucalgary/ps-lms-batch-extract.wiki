@@ -7,6 +7,6 @@ This repository contains [CouchDB design documents](http://wiki.apache.org/couch
 The University of Calgary uses the Desire2Learn XML4 format to transmit people and course information to the [Desire2Learn (D2L) Holding Tank](https://community.desire2learn.com/d2l/le/content/1947/viewContent/131485/View). This integration system was originally created for the following two reasons.
 
 1. PeopleSoft can export the required information in [IMS Enterprise](http://www.imsglobal.org/enterprise/) format. This is similar to the D2L XML4 format, but requires some modifications.
-2. Course code, course description, and other pieces of data differ between PeopleSoft (the system of record) and what users are accustomed to in other contexts. Data transformations on the PeopleSoft exports are required to match user expectations in Desire2Learn.
+2. Course code, course description, and other pieces of data differ between PeopleSoft (the system of record) and what users are accustomed to in the context of the learning environment. Data transformations on the PeopleSoft exports are required to match user expectations.
 
 The role of the integration system expanded during the Desire2Learn implementation project to include data from Destiny One for Continuing Education, and to export data to Ares for copyright management.
