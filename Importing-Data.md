@@ -8,6 +8,6 @@ The `ps2couch` python script reads IMS Enterprise data (including D2L XML4 data)
 ## Example invocations
 
 	export LMS_DATA_DB_URL="http://127.0.0.1:5984/lms-data"
-	ps2couch /Users/king/D2L_EXTRACT_FALL_D2L2147MEMBERSHIP.XML membership member LMS_DATA_DB
-	ps2couch /Users/king/D2L_EXTRACT_FALL_D2L2147GROUP.XML group course LMS_DATA_DB
-	ps2couch /Users/king/D2L_EXTRACT_FALL_D2L2147PEOPLE.XML person person LMS_DATA_DB
+	ps2couch ~/D2L_EXTRACT_MEMBERSHIP.XML membership member LMS_DATA_DB
+	ps2couch ~/D2L_EXTRACT_GROUP.XML group course LMS_DATA_DB
+	ps2couch ~/D2L_EXTRACT_PEOPLE.XML person person LMS_DATA_DB
