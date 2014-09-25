@@ -10,3 +10,12 @@ The Desire2Learn Holding Tank expects five files covering templates, offerings, 
 	curl -o 3-sections.xml "$DB_LIST"/xml4_section/processed_courses?include_docs=True
 	curl -o 4-users.xml "$DB_LIST""/xml4_user/processed_people?group=True&group_level=1"
 	curl -o 5-enrollments.xml "$DB_LIST"/xml4_enrollment/processed_memberships
+
+## Ares
+
+Ares expects three files covering courses, course members, users. The following are example requests using cURL to CouchDB that will generate these three files.
+
+	export DB_LIST="http://127.0.0.1:5984/lms-data/_design/lms/_list"
+	curl -o courses.txt "$DB_LIST"/ares_courses/processed_courses?include_docs=True
+	curl -o courseusers.txt "$DB_LIST"/ares_courseusers/processed_memberships
+	curl -o users.txt "$DB_LIST""/ares_users/processed_people?group=True&group_level=1"
